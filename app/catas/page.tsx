@@ -2,6 +2,7 @@ import Database from 'better-sqlite3';
 import { drizzle } from 'drizzle-orm/better-sqlite3';
 import { valoraciones } from '@/src/db/schema';
 import { guardarValoracion } from './actions';
+import SubmitButton from '@/app/catas/SubmitButton'
 
 export default function Cataspage() {
     const sqlite = new Database('data/tueste-norte.db');
@@ -63,9 +64,7 @@ export default function Cataspage() {
                 </select>
             </div>
 
-            <button type="submit">
-                Enviar valoración
-            </button>
+          <SubmitButton />
 </form>
       
 
